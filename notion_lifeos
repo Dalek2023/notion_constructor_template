@@ -1,0 +1,7 @@
+notion-lifeos/
+ ├── package.json
+ ├── .env.example
+ ├── src/
+ │    ├── bootstrap.ts
+ │    └── schema/life-os.ts
+ └── README.md
